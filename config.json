@@ -1,0 +1,8 @@
+{
+  "imap_host": "posteo.de",
+  "imap_port": 993,
+  "imap_user": "user@posteo.de",
+  "imap_password": "XXXXXXXX",
+  "root_folder": "INBOX",
+  "archive_dir": "/Volumes/Backup/Email"
+}
