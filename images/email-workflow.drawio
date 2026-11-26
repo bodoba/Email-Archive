@@ -1,0 +1,42 @@
+<mxfile host="Electron">
+  <diagram name="Seite-1" id="zPBvnhJQwctzyKinc0mF">
+    <mxGraphModel dx="722" dy="670" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-5" edge="1" parent="1" source="L2kjF_ObPOiYU0tZdB3_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#E6E6E6;" target="L2kjF_ObPOiYU0tZdB3_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&amp;nbsp; &lt;b&gt;IMAP&lt;/b&gt;&lt;div&gt;&amp;nbsp; getmail.py&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-6" edge="1" parent="1" source="L2kjF_ObPOiYU0tZdB3_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#E6E6E6;" target="L2kjF_ObPOiYU0tZdB3_-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="280" />
+              <mxPoint x="220" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&amp;nbsp; &lt;b&gt;mbox&lt;/b&gt;&lt;div&gt;&amp;nbsp; mbox2archive.py&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-7" edge="1" parent="1" source="L2kjF_ObPOiYU0tZdB3_-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#E6E6E6;" target="L2kjF_ObPOiYU0tZdB3_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&amp;nbsp; &lt;b&gt;PST / EML&lt;/b&gt;&lt;div&gt;&amp;nbsp; pst2archive.py&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-9" edge="1" parent="1" source="L2kjF_ObPOiYU0tZdB3_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#E6E6E6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="L2kjF_ObPOiYU0tZdB3_-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#FFF2CC;strokeColor=#b46504;verticalAlign=top;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;b&gt;Normalized Archive&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;folders.json&lt;/li&gt;&lt;li&gt;metadata.json&lt;/li&gt;&lt;li&gt;folder/*.eml&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="180" x="250" y="237.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L2kjF_ObPOiYU0tZdB3_-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; eml2html.py&lt;/b&gt;&lt;/span&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;MIME + attachements&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Folder navigation&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Full-text search&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Static HTML pages&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="480" y="230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

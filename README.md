@@ -8,6 +8,8 @@ it's created for example by Outlook.
 
 All Python scripts use only the Python standard library.
 
+Please check [this BLOG post](https://botblog.bb-zone.com/2026/11/universal-email-archive.html) for some more information and use-cases of the project.
+
 ## How the scripts work together
 
 The scripts split the workflow into two stages:
